@@ -1,0 +1,4 @@
+.carousel-item > img{
+    height: 400px;
+}
+/* > img means first img in each of that class */
